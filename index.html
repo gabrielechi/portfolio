@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Gabriele Chillon, Computer and Automation Engineering">Gabriele Chillon, Ingegneria Informatica e dell’Automazione</title>
+<meta name="description" content="Portfolio di Gabriele Chillon, Dottore in Ingegneria Informatica e dell’Automazione. Informatica, IoT, robotica e cybersecurity." data-attr="content" data-en="Portfolio of Gabriele Chillon, Computer and Automation Engineering graduate. Computer science, IoT, robotics and cybersecurity.">
+<meta name="theme-color" content="#e4e6e8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Gabriele Chillon">
+<meta property="og:description" content="Dottore in Ingegneria Informatica e dell’Automazione. Informatica, IoT, robotica e cybersecurity.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="font/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stile.css">
+<script>
+// Tema e lingua si decidono prima del primo disegno. Le chiavi sono le stesse delle pagine di NOX: la scelta vale per entrambe.
+// Lingua: quella scelta con il selettore, altrimenti la prima tra italiano e inglese chiesta dal browser, altrimenti inglese.
+(function(r){r.className='js';var t=null,l=null;try{t=localStorage.getItem('nox-theme');l=localStorage.getItem('nox-lang')}catch(e){}
+if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';r.dataset.tema=t;
+if(l!=='it'&&l!=='en')l=((navigator.languages||[navigator.language]).map(function(x){return String(x).slice(0,2).toLowerCase()}).filter(function(x){return x==='it'||x==='en'})[0])||'en';r.lang=l})(document.documentElement);
+</script>
+<!--dominio--><link rel="canonical" href="https://gchillon.com/"><meta property="og:url" content="https://gchillon.com/"><meta property="og:image" content="https://gchillon.com/img/condivisione.jpg"><meta name="twitter:image" content="https://gchillon.com/img/condivisione.jpg"><!--/dominio-->
+</head>
+<body>
+<a class="salta" href="#contenuto"><span lang="it">Vai al contenuto</span><span lang="en">Skip to content</span></a>
+
+<header class="testata">
+  <div class="fascia testata__riga">
+    <a class="testata__nome" href="#inizio">Gabriele Chillon</a>
+    <nav aria-label="Principale" data-attr="aria-label" data-en="Main">
+      <a href="#progetti"><span lang="it">Progetti</span><span lang="en">Projects</span></a>
+      <a href="#contatti"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
+      <a class="testata__github" href="https://github.com/gabrielechi" aria-label="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>GitHub</span></a>
+    </nav>
+    <div class="lingua" role="group" aria-label="Lingua" data-attr="aria-label" data-en="Language">
+      <button type="button" data-lingua="it" aria-pressed="true" aria-label="IT, Italiano">IT</button>
+      <button type="button" data-lingua="en" aria-pressed="false" aria-label="EN, English">EN</button>
+    </div>
+    <button class="tema" type="button" aria-pressed="false" aria-label="Tema scuro" data-attr="aria-label" data-en="Dark theme">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.75a8.25 8.25 0 0 1 0 16.5z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="contenuto">
+
+<!-- ───────────── Apertura ───────────── -->
+<section class="apertura fascia" id="inizio" aria-labelledby="nome">
+  <h1 id="nome">Gabriele Chillon</h1>
+  <p class="titolo"><span lang="it">Dottore in Ingegneria Informatica e&nbsp;dell’Automazione</span><span lang="en">Computer and Automation Engineering graduate</span></p>
+
+  <!-- Gli interessi. Ogni oggetto è fatto di strati: --p è la distanza dallo sfondo, da cui nasce la parallasse. -->
+  <div class="interessi">
+    <h2 class="interessi__titolo"><img src="img/ingranaggio.webp" width="160" height="160" alt=""><span lang="it">Interessi</span><span lang="en">Interests</span></h2>
+    <ul class="interessi__elenco">
+      <li class="interesse">
+        <div class="oggetto oggetto--tasti" aria-hidden="true">
+          <img class="oggetto__ombra" src="img/tasti-ombra.webp" width="288" height="288" alt="">
+          <div class="oggetto__scena">
+            <span class="strato strato--corpo" style="--p:0"><img src="img/tasti-corpo.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--tasto-a" style="--p:24"><img src="img/tasti-tasto-a.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--tasto-b" style="--p:24"><img src="img/tasti-tasto-b.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--tasto-c" style="--p:24"><img src="img/tasti-tasto-c.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--tasto-d" style="--p:24"><img src="img/tasti-tasto-d.webp" width="288" height="288" alt=""></span>
+          </div>
+        </div>
+        <h3><span lang="it">Informatica</span><span lang="en">Computer Science</span></h3>
+      </li>
+      <li class="interesse">
+        <div class="oggetto oggetto--iot" aria-hidden="true">
+          <img class="oggetto__ombra" src="img/iot-ombra.webp" width="288" height="288" alt="">
+          <div class="oggetto__scena">
+            <span class="strato strato--corpo" style="--p:0"><img src="img/iot-corpo.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--schermo" style="--p:14"><img src="img/iot-schermo.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--onda-1" style="--p:10"><img src="img/iot-onda-1.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--onda-2" style="--p:18"><img src="img/iot-onda-2.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--onda-3" style="--p:26"><img src="img/iot-onda-3.webp" width="288" height="288" alt=""></span>
+          </div>
+        </div>
+        <h3>IoT</h3>
+      </li>
+      <li class="interesse">
+        <div class="oggetto oggetto--robot" aria-hidden="true">
+          <img class="oggetto__ombra" src="img/robot-ombra.webp" width="288" height="288" alt="">
+          <div class="oggetto__scena">
+            <span class="strato strato--corpo" style="--p:0"><img src="img/robot-corpo.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--testa" style="--p:18"><img src="img/robot-testa.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--viso" style="--p:32"><img src="img/robot-viso.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--occhi" style="--p:40"><img src="img/robot-occhi.webp" width="288" height="288" alt=""></span>
+          </div>
+        </div>
+        <h3><span lang="it">Robotica</span><span lang="en">Robotics</span></h3>
+      </li>
+      <li class="interesse">
+        <div class="oggetto oggetto--lucchetto" aria-hidden="true">
+          <img class="oggetto__ombra" src="img/lucchetto-ombra.webp" width="288" height="288" alt="">
+          <div class="oggetto__scena">
+            <span class="strato strato--corpo" style="--p:0"><img src="img/lucchetto-corpo.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--arco" style="--p:2"><img src="img/lucchetto-arco.webp" width="288" height="288" alt=""></span>
+            <span class="strato strato--serratura" style="--p:24"><img src="img/lucchetto-serratura.webp" width="288" height="288" alt=""></span>
+          </div>
+        </div>
+        <h3>Cybersecurity</h3>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────────── Progetti ─────────────
+     Per aggiungere un progetto copia sorgenti/modello-progetto.html qui sotto, dopo l'article di NOX.
+     Ogni testo è scritto due volte: lang="it" e lang="en". Si vede solo quello della lingua attiva. -->
+<section class="progetti fascia" id="progetti" aria-labelledby="progetti-h">
+  <h2 id="progetti-h"><span lang="it">Progetti</span><span lang="en">Projects</span></h2>
+
+  <article class="progetto" style="--fondo:#4ade9a; --inchiostro:#0d1713" aria-labelledby="nox-h">
+    <div class="progetto__quadro">
+      <div class="progetto__testo">
+        <ul class="tag" aria-label="Ambiti" data-attr="aria-label" data-en="Fields">
+          <li><img src="img/tag-informatica.webp" width="72" height="72" alt=""><span lang="it">Informatica</span><span lang="en">Computer Science</span></li>
+          <li><img src="img/tag-cybersecurity.webp" width="72" height="72" alt="">Cybersecurity</li>
+        </ul>
+        <h3 id="nox-h"><img src="nox/nox-logo.png" width="256" height="256" alt="">NOX</h3>
+        <p><span lang="it">Chat e scambio di file cifrati <span class="nb">end-to-end</span>, su un server che gestisci tu.</span><span lang="en"><span class="nb">End-to-end</span> encrypted chat and file transfer, on a server you run.</span></p>
+        <a class="pulsante progetto__apri" href="nox/index.html"><span lang="it">Apri il sito di NOX</span><span lang="en">Open the NOX site</span></a>
+      </div>
+      <picture class="progetto__foto"><img src="nox/app/chat-lake-1080.webp" srcset="nox/app/chat-lake-1080.webp 1080w, nox/app/chat-lake-2160.webp 2160w" sizes="(min-width: 960px) 760px, 92vw" width="1080" height="1000" loading="lazy" alt="Il client NOX su Windows: una conversazione verificata con l’anteprima di una foto" data-attr="alt" data-en="The NOX client on Windows: a verified conversation with a photo preview"></picture>
+      <ul class="progetto__feature">
+        <li><h4><span lang="it">Cifratura end-to-end</span><span lang="en">End-to-end encryption</span></h4><p><span lang="it">Messaggi, foto, video e documenti si aprono solo sui dispositivi di chi scrive e di chi riceve.</span><span lang="en">Messages, photos, videos and documents open only on the sender’s and the recipient’s devices.</span></p></li>
+        <li><h4><span lang="it">Crittografia post-quantistica</span><span lang="en">Post-quantum cryptography</span></h4><p><span lang="it">Le chiavi nascono da X25519 e <span class="nb">ML-KEM-768</span> insieme. I contenuti sono in <span class="nb">AES-256-GCM</span>.</span><span lang="en">Keys come from X25519 and <span class="nb">ML-KEM-768</span> together. Content uses <span class="nb">AES-256-GCM</span>.</span></p></li>
+        <li><h4><span lang="it">Firme ibride</span><span lang="en">Hybrid signatures</span></h4><p><span lang="it">Ogni identità firma con Ed25519 e <span class="nb">ML-DSA-65</span>: servono entrambe.</span><span lang="en">Every identity signs with Ed25519 and <span class="nb">ML-DSA-65</span>: both are required.</span></p></li>
+        <li><h4><span lang="it">Contatti verificati</span><span lang="en">Verified contacts</span></h4><p><span lang="it">Si confronta un fingerprint. Se le chiavi cambiano, la conversazione si blocca.</span><span lang="en">You compare a fingerprint. If the keys change later, the conversation is blocked.</span></p></li>
+        <li><h4><span lang="it">Cronologia sul dispositivo</span><span lang="en">History on your device</span></h4><p><span lang="it">L’archivio è cifrato e resta da te. Il server tiene un messaggio solo fino alla consegna.</span><span lang="en">The archive is encrypted and stays with you. The server keeps a message only until delivery.</span></p></li>
+        <li><h4><span lang="it">Più dispositivi</span><span lang="en">Multiple devices</span></h4><p><span lang="it">Le chiavi private passano da un computer all’altro in un vault protetto con Argon2id.</span><span lang="en">Private keys move between your computers in a vault protected with Argon2id.</span></p></li>
+        <li><h4><span lang="it">Server da ospitare in proprio</span><span lang="en">Self-hosted server</span></h4><p><span lang="it">Un solo eseguibile per Windows o Linux, senza database esterni.</span><span lang="en">A single executable for Windows or Linux, with no external database.</span></p></li>
+        <li><h4><span lang="it">Windows, macOS e Android</span><span lang="en">Windows, macOS and Android</span></h4><p><span lang="it">Client desktop in C# e app Android in Kotlin, con lo stesso protocollo.</span><span lang="en">Desktop clients in C# and an Android app in Kotlin, on the same protocol.</span></p></li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<!-- ───────────── Contatti ───────────── -->
+<section class="contatti fascia" id="contatti" aria-labelledby="contatti-h">
+  <h2 id="contatti-h"><span lang="it">Contatti</span><span lang="en">Contact</span></h2>
+  <p class="contatti__posta"><a href="mailto:gab.chillon@gmail.com">gab.chillon<wbr>@gmail.com</a></p>
+  <div class="contatti__azioni">
+    <button class="pulsante copia" type="button" data-copia="gab.chillon@gmail.com"><span lang="it">Copia l’indirizzo</span><span lang="en">Copy address</span></button>
+    <a class="freccia" href="https://github.com/gabrielechi">GitHub</a>
+    <span class="contatti__esito" role="status"></span>
+  </div>
+</section>
+</main>
+
+<footer class="fascia piede">
+  <p><span lang="it">Questo sito non usa cookie né statistiche.</span><span lang="en">This site uses no cookies or analytics.</span> <a href="privacy/index.html"><span lang="it">Informativa privacy</span><span lang="en">Privacy notice</span></a></p>
+  <a href="#inizio"><span lang="it">Torna all’inizio</span><span lang="en">Back to top</span></a>
+</footer>
+
+<script src="js/oggetti.js" defer></script>
+<script src="js/pagina.js" defer></script>
+</body>
+</html>
